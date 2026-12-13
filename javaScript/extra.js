@@ -29,15 +29,15 @@ tabBtns.forEach(function (btn) {
 
         // Show the one clicked
         if (target === "features" || target === "features") {
-            featuresSection.style.display = "block";
+            featuresSection.style.display = "";
         }
 
         if (target === "benefit") {
-            benefitSection.style.display = "block";
+            benefitSection.style.display = "";
         }
 
         if (target === "pricing") {
-            pricingSection.style.display = "block";
+            pricingSection.style.display = "";
         }
     
 

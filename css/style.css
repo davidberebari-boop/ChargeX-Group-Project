@@ -9,6 +9,12 @@ body {
   margin: 0;
   padding: 0;
 }
+h1, h2{
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+p{
+  font-family: 'Courier New', Courier, monospace;
+}
 
 header {
   min-height: 53vh;
@@ -20,7 +26,7 @@ header {
   background-size: cover;
   position: relative;
   display: flow-root;
-  margin-bottom: 3rem;
+  margin-bottom: 5rem;
 }
 
 .header1 {
@@ -112,26 +118,29 @@ header {
   background-color: rgb(117, 117, 163);
   border: 1px blue solid;
   border-radius: 20px;
-  width: 7rem;
+  width: 8rem;
   text-align: center;
   font-weight: lighter;
-  margin-bottom: 15px;
-  margin-left: 2rem;
+  margin-bottom: 3rem;
   margin-top: 3rem;
+  margin-left: 5px;
+  padding: 6px;
 }
 
 .chTxt2 {
+  text-align: center;
   font-size: small;
   background-color: darkblue;
   border: white 1px solid;
   border-radius: 20px;
-  width: 7rem;
+  width: 8rem;
   text-align: center;
   font-weight: lighter;
-  padding: 4px;
-  margin-top: 6px;
-  margin-left: 2rem;
   color: white;
+  margin-top: 3rem;
+  margin-bottom: 1rem;
+  padding: 6px;
+  margin-left: 5px;
 }
 
 .smTxt {
@@ -142,7 +151,7 @@ header {
 }
 
 .wires {
-  color: blue;
+  color: goldenrod;
 
 }
 
@@ -150,28 +159,33 @@ header {
 
 /* -------ABOUT SECTION ----------*/
 .about {
+  margin-top: 10rem;
   margin-bottom: 5rem;
   display: flex;
   justify-content: space-evenly;
   margin: 10px 10px;
-  background-color: #faf9f6;
+  background-color: #E8E8E8;
   border-radius: 20px;
 
 }
 
 .about>img {
   width: 50%;
+  border-radius: 20px;
+  padding: 10px;
 }
 
 .about>div>h2 {
+  font-size: 3rem;
   margin-bottom: 5px;
   font-weight: 800;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
 .about>div>p {
   font-size: small;
-  font-weight: 600;
+  font-weight: 500;
+  text-align: left;
 }
 
 button {
@@ -181,6 +195,12 @@ button {
   border: none;
   padding: 5px 10px;
   margin-bottom: 10px;
+  margin-top: 2rem;
+  transition: 0.5s ease-in;
+}
+button:hover{
+  background-color: goldenrod;
+  color: blue;
 }
 
 /* -------------tab section------------------ */
@@ -194,8 +214,18 @@ button {
   transition: 0.2s ease-in;
 }
 
-.tabBtn:hover {
-  background-color: blue;
+.tabBtn:hover,
+.tabBtn.active {
+    background-color: goldenrod;
+    color: darkblue;
+}
+
+
+.features{
+  background-color: #E8E8E8;
+  margin-left: 1rem;
+  margin-right: 1rem;
+  border-radius: 20px;
 }
 
 .connect>img {
@@ -204,12 +234,17 @@ button {
 }
 
 .connect {
+  background-color: #D3D3D3;
+  border-radius: 15px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 5px;
-  margin: 2px 1rem;
+  gap: 2px;
   font-size: 15px;
+}
+.fHeadText{
+  margin: 2rem;
+  font-size: 3rem;
 }
 
 .connect>div>h2 {
@@ -240,6 +275,9 @@ button {
 
 .pricing {
   margin: 1rem 1rem;
+}
+.pricing>h2{
+  margin-bottom: 2rem;
 }
 
 .plans {
@@ -290,20 +328,17 @@ button {
   border: none;
 }
 
-/* hide containers */
-.pricing,
-.benefit {
-  /* display: none; */
-}
 
 /*-------------FAQ-------------*/
 .faq {
   margin: 2rem 2.5rem 2rem 2.5rem;
-  /*   background-color: rgb(223, 231, 234);*/
   border-radius: 10px;
   background-image:
-    linear-gradient(rgba(0, 0, 139, 0.95), rgba(0, 0, 139, 0.95)),
-    url(/img/40.png);
+    linear-gradient(  rgba(0, 35, 80, 0.85),
+    rgba(0, 70, 130, 0.85)),
+    url(/img/30.png);
+  background-size: cover;
+  background-position: center;
   color: white;
 }
 
@@ -343,11 +378,20 @@ button {
 #contact>h2,
 p {
   text-align: center;
+  margin-bottom: 5px;
+}
+#contact>p{
+  margin-bottom: 10px;
 }
 
 #contact>form>button {
   width: 100%;
   background-color: darkblue;
+}
+#contact>form>button:hover{
+  background-color: goldenrod;
+  color: darkblue;
+  border: 1px solid darkblue;
 }
 
 form {
@@ -362,6 +406,10 @@ input {
   border: 1px solid darkslategrey;
 }
 
+
+
+
+/* ---------FOOTER SECTION------------ */
 footer {
   background-color: darkblue;
   text-align: left;
@@ -369,18 +417,56 @@ footer {
   padding: 1rem 1rem;
   margin-top: 3rem;
 }
+.footerHead{
+  margin-bottom: 10px;
+  font-size: 1.6rem;
+}
+.footerHead>h2>i{
+  color: gold;
+}
 
-footer>p {
+
+#footerIcons{
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+#footerIcons>a>i{
+  color: blue;
+  background-color: gold;
+  border-radius: 50%;
+  height: 30px;
+  width: 30px;
+  padding: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+.footerText{
+  text-align: center;
+  font-size: large;
+  margin-bottom: 20px;
+}
+.contacUs{
+  margin: 2rem 2rem 2rem 1rem;
+
+}
+.span{
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+}
+.span>span{
+  font-size: 1rem;
+}
+.contacUs>p{
   text-align: left;
-  margin: 6px 4px;
-  font-size: small;
+}
+.contacUs>p>a{
+  color: gold;
+  text-decoration: none;
 }
 
-footer>p>a {
-  text-decoration: none;
-  color: white;
-  font-size: small;
-}
 
 
 /* update for hambuger */
@@ -391,6 +477,10 @@ footer>p>a {
   font-size: 24px;
   cursor: pointer;
 }
+
+
+
+/* ----------------------Mobile Small to Mobile Medium------------- */
 
 @media (max-width: 768px) {
   .showMenu {
@@ -433,6 +523,15 @@ footer>p>a {
     right: 20px;
     z-index: 101;
   }
+
+  .connect>div>p{
+    text-align: left;
+  }
+ 
+  .fHeadText{
+    font-size: 1.5rem;
+    text-align: center;
+  }
 }
 
 #ans1 #ans2 {
@@ -467,6 +566,10 @@ footer>p>a {
     border-radius: 20px;
   }
 
+  .connect{
+    margin-bottom: 1rem;
+  }
+
   .prices {
     display: flex;
     flex-direction: column;
@@ -486,7 +589,7 @@ footer>p>a {
   }
 
   .faq {
-    margin-top: 20rem;
+    margin-top: 5rem;
   }
 
   .benefit {
@@ -525,13 +628,16 @@ footer>p>a {
   .chTxt {
     margin-bottom: 50px;
     font-size: 18px;
-    width: 8rem;
+    width: 12rem;
+    padding: 5px;
   }
 
   .chTxt2 {
     font-size: 18px;
-    width: 8rem;
-    color: white;
+    width: 12rem;
+    margin-top: 3rem;
+    padding: 10px;
+
   }
 
   #navBar .showMenu,
@@ -581,6 +687,15 @@ footer>p>a {
 
   .about>img {
     width: 40%;
+  }
+
+  /* ----TAB SECTION ----- */
+  .tabBtn{
+    width: 7rem;
+    padding: 7px 5px;
+  }
+  .tab{
+    margin-top: 9rem;
   }
 
   .connect {
