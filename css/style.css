@@ -310,7 +310,9 @@ button:hover{
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 2rem;
-  height: 200px;
+  height: auto;
+  padding: 10px;
+  border-radius: 10px;
 }
 
 .prices>div {
@@ -599,6 +601,10 @@ footer {
   .benefits>p {
     font-size: 20px;
     padding-top: 10px;
+  }
+  .prices {
+   padding: 10px;
+   border-radius: 20px;
   }
 }
 
