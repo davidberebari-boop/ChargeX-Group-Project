@@ -9,10 +9,13 @@ body {
   margin: 0;
   padding: 0;
 }
-h1, h2{
+
+h1,
+h2 {
   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
-p{
+
+p {
   font-family: 'Courier New', Courier, monospace;
 }
 
@@ -21,7 +24,7 @@ header {
   width: 100%;
   margin-top: 0;
   background-image:
-    linear-gradient(rgba(4, 9, 30, 0.7), rgba(4, 9, 30, 0.7)), url(/img/60.png);
+    linear-gradient(rgba(4, 9, 30, 0.7), rgba(4, 9, 30, 0.7)), url(../img/60.png);
   background-position: center;
   background-size: cover;
   position: relative;
@@ -198,7 +201,8 @@ button {
   margin-top: 2rem;
   transition: 0.5s ease-in;
 }
-button:hover{
+
+button:hover {
   background-color: goldenrod;
   color: blue;
 }
@@ -216,12 +220,12 @@ button:hover{
 
 .tabBtn:hover,
 .tabBtn.active {
-    background-color: goldenrod;
-    color: darkblue;
+  background-color: goldenrod;
+  color: darkblue;
 }
 
 
-.features{
+.features {
   background-color: #E8E8E8;
   margin-left: 1rem;
   margin-right: 1rem;
@@ -242,7 +246,8 @@ button:hover{
   gap: 2px;
   font-size: 15px;
 }
-.fHeadText{
+
+.fHeadText {
   margin: 2rem;
   font-size: 3rem;
 }
@@ -276,7 +281,8 @@ button:hover{
 .pricing {
   margin: 1rem 1rem;
 }
-.pricing>h2{
+
+.pricing>h2 {
   margin-bottom: 2rem;
 }
 
@@ -336,9 +342,9 @@ button:hover{
   margin: 2rem 2.5rem 2rem 2.5rem;
   border-radius: 10px;
   background-image:
-    linear-gradient(  rgba(0, 35, 80, 0.85),
-    rgba(0, 70, 130, 0.85)),
-    url(/img/30.png);
+    linear-gradient(rgba(0, 35, 80, 0.85),
+      rgba(0, 70, 130, 0.85)),
+    url(../img/30.png);
   background-size: cover;
   background-position: center;
   color: white;
@@ -382,7 +388,8 @@ p {
   text-align: center;
   margin-bottom: 5px;
 }
-#contact>p{
+
+#contact>p {
   margin-bottom: 10px;
 }
 
@@ -390,7 +397,8 @@ p {
   width: 100%;
   background-color: darkblue;
 }
-#contact>form>button:hover{
+
+#contact>form>button:hover {
   background-color: goldenrod;
   color: darkblue;
   border: 1px solid darkblue;
@@ -419,21 +427,24 @@ footer {
   padding: 1rem 1rem;
   margin-top: 3rem;
 }
-.footerHead{
+
+.footerHead {
   margin-bottom: 10px;
   font-size: 1.6rem;
 }
-.footerHead>h2>i{
+
+.footerHead>h2>i {
   color: gold;
 }
 
 
-#footerIcons{
+#footerIcons {
   display: flex;
   gap: 20px;
   justify-content: center;
 }
-#footerIcons>a>i{
+
+#footerIcons>a>i {
   color: blue;
   background-color: gold;
   border-radius: 50%;
@@ -445,26 +456,32 @@ footer {
   align-items: center;
 
 }
-.footerText{
+
+.footerText {
   text-align: center;
   font-size: large;
   margin-bottom: 20px;
 }
-.contacUs{
+
+.contacUs {
   margin: 2rem 2rem 2rem 1rem;
 
 }
-.span{
+
+.span {
   margin-bottom: 10px;
   font-size: 1.5rem;
 }
-.span>span{
+
+.span>span {
   font-size: 1rem;
 }
-.contacUs>p{
+
+.contacUs>p {
   text-align: left;
 }
-.contacUs>p>a{
+
+.contacUs>p>a {
   color: gold;
   text-decoration: none;
 }
@@ -526,11 +543,11 @@ footer {
     z-index: 101;
   }
 
-  .connect>div>p{
+  .connect>div>p {
     text-align: left;
   }
- 
-  .fHeadText{
+
+  .fHeadText {
     font-size: 1.5rem;
     text-align: center;
   }
@@ -568,7 +585,7 @@ footer {
     border-radius: 20px;
   }
 
-  .connect{
+  .connect {
     margin-bottom: 1rem;
   }
 
@@ -602,9 +619,10 @@ footer {
     font-size: 20px;
     padding-top: 10px;
   }
+
   .prices {
-   padding: 10px;
-   border-radius: 20px;
+    padding: 10px;
+    border-radius: 20px;
   }
 }
 
@@ -696,11 +714,12 @@ footer {
   }
 
   /* ----TAB SECTION ----- */
-  .tabBtn{
+  .tabBtn {
     width: 7rem;
     padding: 7px 5px;
   }
-  .tab{
+
+  .tab {
     margin-top: 9rem;
   }
 
