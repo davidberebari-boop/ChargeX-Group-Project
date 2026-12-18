@@ -25,7 +25,7 @@ tabBtns.forEach(function (btn) {
         if (featuresSection) featuresSection.style.display = "none";
         if (benefitSection) benefitSection.style.display = "none";
         if (pricingSection) pricingSection.style.display = "none";
-     
+
 
         // Show the one clicked
         if (target === "features" || target === "features") {
@@ -39,7 +39,7 @@ tabBtns.forEach(function (btn) {
         if (target === "pricing") {
             pricingSection.style.display = "";
         }
-    
+
 
         // Make clicked button active
         tabBtns.forEach(function (b) {
@@ -62,31 +62,13 @@ if (learnMoreBtn && aboutText) {
     });
 }
 
-            //  CHOOSE PLAN BUTTONS 
-// When a plan is chosen, highlight it and go to Waitlist
+//  CHOOSE PLAN BUTTONS 
+// When a plan is chosen, highlight it 
 
 const planBtns = document.querySelectorAll(".plans button");
-const contactSection = document.getElementById("contact");
-
 planBtns.forEach(function (btn) {
     btn.addEventListener("click", function () {
-        // Remove highlight from all plans
-        const allPlans = document.querySelectorAll(".plans");
-        allPlans.forEach(function (plan) {
-            plan.style.border = "none";
-        });
-
-        // Highlight the plan that was clicked
-        const thisPlan = btn.parentElement;
-        thisPlan.style.border = "3px solid #facc15";
-        thisPlan.style.borderRadius = "10px";
-
-        btn.textContent = "Plan Selected ✓";
-
-        // Scroll to Waitlist form
-        if (contactSection) {
-            contactSection.scrollIntoView({ behavior: "smooth" });
-        }
+        btn.textContent = "Plan Selected ";
     });
 });
 
@@ -103,24 +85,10 @@ if (waitlistForm) {
 
         const name = nameInput.value.trim();
         const email = emailInput.value.trim();
-
-        if (name === "" || email === "") {
-            alert("Please enter your full name and email.");
-            return;
-        }
-
-        if (!email.includes("@")) {
-            alert("Please enter a valid email.");
-            return;
-        }
-
         // Create success message if it doesn't exist yet
         let successMsg = document.getElementById("waitlistMsg");
         if (!successMsg) {
             successMsg = document.createElement("p");
-            successMsg.id = "waitlistMsg";
-            successMsg.style.color = "green";
-            successMsg.style.fontWeight = "bold";
             waitlistForm.appendChild(successMsg);
         }
 

@@ -169,6 +169,7 @@ header {
   margin: 10px 10px;
   background-color: #E8E8E8;
   border-radius: 20px;
+  padding: 10px;
 
 }
 
@@ -201,6 +202,19 @@ button {
   margin-top: 2rem;
   transition: 0.5s ease-in;
 }
+
+button,
+a {
+  text-decoration: none;
+  color: blue;
+}
+
+button,
+a :hover {
+  color: white;
+
+}
+
 
 button:hover {
   background-color: goldenrod;

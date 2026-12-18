@@ -20,12 +20,6 @@ document.querySelectorAll('#navBar ul a').forEach(link => {
 
 });
 
-// // Close when a link is clicked
-// document.querySelectorAll('#navBar ul a').forEach(link => {
-//     click.addEventListener('click', () => {
-//         navBar.classList.remove('open');
-//     });
-// });
 
 // FAQ FUNCTION
 // FAQ 1 
